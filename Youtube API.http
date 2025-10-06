@@ -1,0 +1,6 @@
+@Youtube_API_HostAddress = http://localhost:5183
+
+GET {{Youtube_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "xXkhf0HtN3E8iOfbg8fEJcFXrnBu2OTr4/mYdfhF7cc=",
+  "Source": "Youtube API",
+  "BasePath": "_content/Youtube API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Youtube API\\wwwroot",
+      "Source": "Youtube API",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Youtube API\\wwwroot\\",
+      "BasePath": "_content/Youtube API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\365662624\\Documents\\Youtube API\\wwwroot\\index.html",
+      "SourceId": "Youtube API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Youtube API\\wwwroot\\",
+      "BasePath": "_content/Youtube API",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\365662624\\Documents\\Youtube API\\wwwroot\\script.js",
+      "SourceId": "Youtube API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Youtube API\\wwwroot\\",
+      "BasePath": "_content/Youtube API",
+      "RelativePath": "script.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\365662624\\Documents\\Youtube API\\wwwroot\\style.css",
+      "SourceId": "Youtube API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\365662624\\Documents\\Youtube API\\wwwroot\\",
+      "BasePath": "_content/Youtube API",
+      "RelativePath": "style.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ]
+}
